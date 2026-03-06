@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta class="discription" content="travel webpage">
+    <title>Travael WebPage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: beige;
+        }
+
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .navbar-nav {
+            font-size: 22px;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.40), rgba(0, 0, 0, 0.95)),
+                url(https://i.pinimg.com/1200x/87/65/45/8765451a141072d467c47e67195d4740.jpg) center/cover no-repeat;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px;
+            color: white;
+        }
+
+        .hero-container p {
+            font-size: 38px;
+            font-weight: 15px;
+        }
+
+        .hero-container h1 {
+
+            font-size: 50px;
+        }
+
+        .bi {
+            font-size: 40px;
+            color: yellow;
+
+        }
+
+        .btn {
+            color: white;
+            font-size: 20px;
+            border-radius: 10px;
+            padding: 10px;
+            font-weight: bolder;
+            background-color: black;
+
+
+        }
+
+        section {
+            padding: 50px 0;
+        }
+
+        .activity-card-img {
+            height: 300px;
+            object-fit: cover;
+            cursor: pointer;
+
+
+        }
+
+        .container-1 .bi {
+            color: black;
+        }
+        /* Section styling */
+#features {
+  padding: 3rem 1.5rem;
+  background-color: #f0f8ff;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+
+.features {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr; 
+  background: beige;
+}
+
+
+.feature {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+ 
+}
+
+.feature h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .features {
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  .features {
+    grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  }
+}
+    </style>
+
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="travel">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Fly <i class="bi bi-hearts "></i> Us</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarMenu">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+
+                        <li class="nav-item"> <a class="nav-link" href="#Destination">Destinations</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="#Features">Features</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="#Contact">Contact</a></li>
+
+                    </ul>
+
+
+                </div>
+
+
+
+            </div>
+
+        </nav>
+    </div>
+
+    <!-- hero content -->
+
+    <section class="hero">
+        <div class="hero-container ">
+            <p class="lead">Explore More Build Your Memories</i></p>
+            <h1>Adventure is calling , <i class="bi bi-balloon-heart-fill"></i>
+                Memories are Waiting </h1>
+            <a href="#Destinations" class="btn btn-warning mt-3">Let's Fly</a>
+
+        </div>
+
+    </section>
+
+    <!-- cards -->
+
+
+    <section class="container-1 my-5 ">
+        <h2 class="text-center mb-4">Destinations....!!!! <i class="bi bi-emoji-smile-fill"></i></h2>
+        <div class="row">
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.pinimg.com/736x/d2/8d/ab/d28dab6a28d4011d4f22da89e1a5a84e.jpg"
+                        class="activity-card-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold text-center">
+                            London
+
+                        </h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Ab ea eum quod explicabo nulla dicta temporibus unde
+                            iusto ex accusamus mollitia, nam odit. Expedita
+                            reiciendis deserunt dolorem voluptas minima
+                            repellendus!
+                        </p>
+                        <a href="#" class="btn btn-primary d-flex justify-content-center ">Explore</a>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm ">
+                    <img src="https://i.pinimg.com/736x/51/94/d2/5194d226ac230998fb027a46d8b6d82a.jpg"
+                        class="activity-card-img card-img-top blink-img" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold text-center">
+                            Paris
+                        </h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Ab ea eum quod explicabo nulla dicta temporibus
+                            unde iusto ex accusamus mollitia, nam odit. Expedita reiciendis deserunt dolorem
+                            voluptas minima repellendus!
+                        </p>
+                        <a href="#" class="btn btn-primary d-flex justify-content-center">Explore</a>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.pinimg.com/736x/27/fd/47/27fd474c7fe3a3a0fe8d8de8c692fefa.jpg"
+                        class="activity-card-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold text-center">
+                            Swizterland
+                        </h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Ab ea eum quod explicabo nulla dicta temporibus
+                            unde iusto ex accusamus mollitia, nam odit. Expedita reiciendis deserunt dolorem
+                            voluptas minima repellendus!
+                        </p>
+                        <a href="#" class="btn btn-primary d-flex justify-content-center">Explore</a>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.pinimg.com/736x/85/50/8a/85508a7fe438e204d3314220d6cc7f20.jpg"
+                        class="activity-card-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold text-center">
+                            Maldives
+                        </h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Ab ea eum quod explicabo nulla dicta temporibus
+                            unde iusto ex accusamus mollitia, nam odit. Expedita reiciendis deserunt dolorem
+                            voluptas minima repellendus!
+                        </p>
+                        <a href="#" class="btn btn-primary d-flex justify-content-center">Explore</a>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.pinimg.com/1200x/73/45/ca/7345cac28384bbe615406351ba209efc.jpg"
+                        class="activity-card-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold text-center">
+                            Malaysia
+                        </h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Ab ea eum quod explicabo nulla dicta temporibus
+                            unde iusto ex accusamus mollitia, nam odit. Expedita reiciendis deserunt dolorem
+                            voluptas minima repellendus!
+                        </p>
+                        <a href="#" class="btn btn-primary d-flex justify-content-center">Explore</a>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.pinimg.com/736x/94/01/a3/9401a3177badb6ae7ca70ebf3f261ef4.jpg"
+                        class="activity-card-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold text-center">
+                            Europe
+                        </h5>
+                        <p class="card-text ">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Ab ea eum quod explicabo nulla dicta temporibus
+                            unde iusto ex accusamus mollitia, nam odit. Expedita reiciendis deserunt dolorem
+                            voluptas minima repellendus!
+                        </p>
+                        <a href="#" class="btn btn-primary d-flex justify-content-center">Explore</a>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- features -->
+
+    <section id="features">
+        <h2 class="section-title fw-bold">Features</h2>
+        <div class="features">
+            <div class="feature">
+                <h3 class="fw-bold" c>Top Destinations</h3>
+                <p>Discover popular and hidden destinations around the world.</p>
+            </div>
+            <div class="feature">
+                <h3 class="fw-bold">Affordable Packages </h3>
+                <p>Travel packages designed to suit every budget and preference.</p>
+            </div>
+            <div class="feature">
+                <h3 class="fw-bold">24/7 Support</h3>
+                <p>We are here to help you anytime, anywhere during your trip.</p>
+            </div>
+            <div class="feature">
+                <h3 class="fw-bold">Customer Reviews</h3>
+                <p>Read feedback from travelers who trusted us for their journeys.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact -->
+
+    <section class="container-2 my-5 ">
+        <h2 class="text-center fw-bold mb-4">Contact </h2>
+
+        <div>
+            <div class="col-md-6 mx-auto">
+                <label class="form-label fw-bold" for="">Full Name</label>
+                <input required class="form-control " type="text">
+            </div>
+
+            <div class="col-md-6 mx-auto ">
+                <label class="form-label fw-bold" for="">Email</label>
+                <input required class="form-control" type="email">
+            </div>
+        </div>
+
+        <div class="col-md-6 mx-auto">
+            <label class="form-label fw-bold text" for="">Contact Number</label>
+            <input required class="form-control" type="tel">
+        </div>
+        <div class="col-md-6 mx-auto">
+            <label class="form-label fw-bold">Message</label>
+            <textarea name="message" class="form-control" rows="4" required></textarea>
+        </div>
+
+        <div class="text-center mx-auto ">
+            <button type="submit" class="btn btn-primary mt-3">Send Message</button>
+        </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+
+    <div>
+
+        <footer class="bg-dark text-white fw-bold p-4">
+
+            <div class="container text-center">
+
+                <p class="mb-0">Fly <i class="bi bi-hearts "></i> Us &copy; All Rights Reserved </p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
